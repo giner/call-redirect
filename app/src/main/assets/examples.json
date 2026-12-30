@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Getting started: route one number to another one",
+    "pattern": "^(?:\\+81|0)8012345678$",
+    "replacement": "+818012345679"
+  },
+  {
+    "name": "mineo denwa (Japan): prefix the VoIP access number, skipping freephone, navigation and toll-free ranges",
+    "pattern": "^\\+81(?!120|570|800)(\\d+)$",
+    "replacement": "00882920$1"
+  }
+]
