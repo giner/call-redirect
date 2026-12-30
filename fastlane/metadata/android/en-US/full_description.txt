@@ -1,0 +1,9 @@
+Call Redirect rewrites outgoing phone numbers using a regular expression before the call is placed.
+
+Enter a pattern and a replacement, and matching numbers are automatically rewritten, while the dialer and call log retain the original number.
+
+Built-in examples help you get started.
+
+Turning rewriting off lets calls pass through unchanged.
+
+Requires Android 10 or later.
