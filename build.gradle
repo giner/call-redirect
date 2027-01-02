@@ -1,3 +1,9 @@
 plugins {
     id 'com.android.application' version '9.5.3' apply false
 }
+
+def projectName = rootProject.name
+
+tasks.register('printName') {
+    println(projectName)
+}
